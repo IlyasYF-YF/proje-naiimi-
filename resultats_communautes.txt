@@ -1,0 +1,27 @@
+=== RÉSULTATS LPA - DBLP Network ===
+
+Nombre total de communautés : 43190
+Taille moyenne : 7.34
+Taille max : 15278
+
+Top 20 communautés :
+  Communauté 1 : 15278 membres
+  Communauté 2 : 284 membres
+  Communauté 3 : 279 membres
+  Communauté 4 : 267 membres
+  Communauté 5 : 231 membres
+  Communauté 6 : 225 membres
+  Communauté 7 : 209 membres
+  Communauté 8 : 188 membres
+  Communauté 9 : 183 membres
+  Communauté 10 : 177 membres
+  Communauté 11 : 173 membres
+  Communauté 12 : 172 membres
+  Communauté 13 : 168 membres
+  Communauté 14 : 160 membres
+  Communauté 15 : 147 membres
+  Communauté 16 : 144 membres
+  Communauté 17 : 142 membres
+  Communauté 18 : 141 membres
+  Communauté 19 : 137 membres
+  Communauté 20 : 134 membres
